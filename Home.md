@@ -1,6 +1,7 @@
 ### My Sublime Settings
 
-`{
+```
+{
 	"caret_extra_bottom": 3,
 	"caret_extra_top": 3,
 	"caret_extra_width": 2,
@@ -181,5 +182,5 @@
 	"style": "default",
 	"theme": "Seti.sublime-theme"
 }
-`````
+```
 
